@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/NtfsHardLink.csproj" />
+  <Project Path="tests/NtfsHardLink.Tests.csproj" />
+</Solution>
